@@ -1,15 +1,15 @@
 {
   "schema": "verification-index/v1",
   "project": "Tide & Timber Sea Kayak Tours",
-  "updated_at": "2026-12-17T07:40:01.170142Z",
+  "updated_at": "2026-12-17T11:40:41.950824Z",
   "packages": [
     {
       "id": "task-002-tide-and-timber",
       "path": "tasks/task-002-tide-and-timber",
       "status": "verified",
-      "revision": 1,
+      "revision": 2,
       "score": 100,
-      "seal": "63715460956b580c8d73a157d808a0eff52b83df377fc8a4cd9e343a5bec0cc9"
+      "seal": "5b6bc08b2498663ed99fe93fb7731effc01d410b961617f5c4864a0e02529c4c"
     }
   ]
 }
