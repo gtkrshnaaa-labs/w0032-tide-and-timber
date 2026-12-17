@@ -31,16 +31,16 @@
     "title": "Tide & Timber Sea Kayak Tours complete site from PRD",
     "summary": "Design stock sea kayak touring site with guided expeditions, live trip booking, packing guide, coastal route notes, and field journal.",
     "status": "verified",
-    "revision": 2,
+    "revision": 3,
     "created_at": "2026-12-17T07:39:59.878048Z",
-    "sealed_at": "2026-12-17T11:40:40.263844Z"
+    "sealed_at": "2026-12-17T12:08:31.021767Z"
   },
   "project": {
     "name": "Tide & Timber Sea Kayak Tours",
     "path": "w0032-tide-and-timber",
     "branch": "devv",
-    "commit": "3b36adff2fcea082a1c1145886f9fd45e40c845b",
-    "task_file": "tasks/003-professional-design-audit.md"
+    "commit": "64a27130184183d11119f7b4a4517956c7e4f204",
+    "task_file": "tasks/004-align-content-margins.md"
   },
   "environment": {
     "delivery": "Static site plus Docker nginx bundle",
@@ -80,7 +80,7 @@
     {
       "id": "home-desktop",
       "file": "01-home-desktop.jpg",
-      "relativePath": "screenshots/run-002/01-home-desktop.jpg",
+      "relativePath": "screenshots/run-003/01-home-desktop.jpg",
       "state": "desktop",
       "page": "/",
       "feature": "home",
@@ -94,13 +94,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "9cd0fc0e9b2e6853d22bf1feb38ce07869d331ba8b23b457303a982f8f4f0c1a",
-      "bytes": 360620
+      "sha256": "9defc00185f17a7c54c0d2b8fbd318c8e5b7e7b1c7a02be06826bb793ac3789a",
+      "bytes": 360766
     },
     {
       "id": "home-mobile",
       "file": "02-home-mobile.jpg",
-      "relativePath": "screenshots/run-002/02-home-mobile.jpg",
+      "relativePath": "screenshots/run-003/02-home-mobile.jpg",
       "state": "mobile",
       "page": "/",
       "feature": "home",
@@ -114,13 +114,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "e9918a0460ed1d8e543a63328726d34aef05fe8cd688a17ecbbc3811bbc557c8",
-      "bytes": 276705
+      "sha256": "0897c83004f9d8f8a0b2c9412f569b4297e0f60726326562274c333a5c6f72f9",
+      "bytes": 272032
     },
     {
       "id": "trips-desktop",
       "file": "03-trips-desktop.jpg",
-      "relativePath": "screenshots/run-002/03-trips-desktop.jpg",
+      "relativePath": "screenshots/run-003/03-trips-desktop.jpg",
       "state": "desktop",
       "page": "/pages/trips.html",
       "feature": "expedition catalogue",
@@ -134,13 +134,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "0fc2a4396ebcfed340b4a966fdb8511b1abd6fa24a4ffb576395ccbff56d0d64",
-      "bytes": 186400
+      "sha256": "d01597247c3a6dd066a347a0060930bc9e77612f59e9aa3fc2b65b8c071beeb6",
+      "bytes": 186597
     },
     {
       "id": "trips-filtered",
       "file": "04-trips-filtered.jpg",
-      "relativePath": "screenshots/run-002/04-trips-filtered.jpg",
+      "relativePath": "screenshots/run-003/04-trips-filtered.jpg",
       "state": "filtered",
       "page": "/pages/trips.html",
       "feature": "difficulty filter",
@@ -154,13 +154,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "784cfa527390604d4d06809934d9ae27cc0bc32d128ed7689f1ade708627b400",
-      "bytes": 107379
+      "sha256": "2bc18e8e6f839d040bf9164e7bf95317b37692697651aff9f6c2c40fb2b1143c",
+      "bytes": 107602
     },
     {
       "id": "trips-empty",
       "file": "05-trips-empty.jpg",
-      "relativePath": "screenshots/run-002/05-trips-empty.jpg",
+      "relativePath": "screenshots/run-003/05-trips-empty.jpg",
       "state": "empty search",
       "page": "/pages/trips.html",
       "feature": "search empty state",
@@ -174,13 +174,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "277243444809482eeab4ce7e298b6df27ca2334cf0cd05365c695c49cf3c8e04",
-      "bytes": 84375
+      "sha256": "580cccbc42fc436c49efe0d4b464d9d959ca79ee839becc34dab300b1d1cd8a9",
+      "bytes": 84542
     },
     {
       "id": "trip-detail-desktop",
       "file": "06-trip-detail-desktop.jpg",
-      "relativePath": "screenshots/run-002/06-trip-detail-desktop.jpg",
+      "relativePath": "screenshots/run-003/06-trip-detail-desktop.jpg",
       "state": "desktop",
       "page": "/pages/trips/harbour-morning-paddle.html",
       "feature": "trip detail",
@@ -194,13 +194,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "2c3d9f1a0fac3cf15dfb2838448348cbb743e0134d6ad85c69bb8fbf7764e0b1",
-      "bytes": 198389
+      "sha256": "32f007af2948157cd257dc7f56b7a3ddf7f71e654beae048165ca156cab2cc61",
+      "bytes": 198636
     },
     {
       "id": "trip-booking-total",
       "file": "07-trip-booking-total.jpg",
-      "relativePath": "screenshots/run-002/07-trip-booking-total.jpg",
+      "relativePath": "screenshots/run-003/07-trip-booking-total.jpg",
       "state": "booking configured",
       "page": "/pages/trips/harbour-morning-paddle.html",
       "feature": "booking form",
@@ -214,13 +214,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "91bc065c6e5272cd30997547c7878ab9293e693f16727633110f1a046a9ac6b0",
-      "bytes": 200006
+      "sha256": "56cb688337bc77620e34ed76cd3ec97390fe65d0c83a02a0fa4dba3512318de4",
+      "bytes": 200104
     },
     {
       "id": "trip-booking-confirmed",
       "file": "08-trip-booking-confirmed.jpg",
-      "relativePath": "screenshots/run-002/08-trip-booking-confirmed.jpg",
+      "relativePath": "screenshots/run-003/08-trip-booking-confirmed.jpg",
       "state": "booking confirmed",
       "page": "/pages/trips/harbour-morning-paddle.html",
       "feature": "booking confirmation",
@@ -234,13 +234,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "d3b1551b88f8e339d6ca346827f139b8876d210e342f2c13bb105eb2bb9f6e8d",
-      "bytes": 217507
+      "sha256": "df5cae1a15a8c901e0f3540c1380edf906a88f9aa15c71f3ca6215155014d8cf",
+      "bytes": 217629
     },
     {
       "id": "prepare-desktop",
       "file": "09-prepare-desktop.jpg",
-      "relativePath": "screenshots/run-002/09-prepare-desktop.jpg",
+      "relativePath": "screenshots/run-003/09-prepare-desktop.jpg",
       "state": "desktop",
       "page": "/pages/prepare.html",
       "feature": "prepare guide",
@@ -254,13 +254,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "8a002a821b131d1cacfb3c44964101c23cd6875367436359a052b6e2f33810ba",
-      "bytes": 169613
+      "sha256": "4625f9632bd4438add406b901a69944c813341a235c5b8185ab9ad3eafcacfb9",
+      "bytes": 169682
     },
     {
       "id": "prepare-checked",
       "file": "10-prepare-checked.jpg",
-      "relativePath": "screenshots/run-002/10-prepare-checked.jpg",
+      "relativePath": "screenshots/run-003/10-prepare-checked.jpg",
       "state": "checklist checked",
       "page": "/pages/prepare.html",
       "feature": "packing checklist",
@@ -274,13 +274,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "945ddddc73b4d6bddb11c8bdbdf0b8a12553e8f82c2c436374f3e20db388e875",
-      "bytes": 169895
+      "sha256": "69dc749e17331c508ff8765e92136b8bb41589af706b4c9a4a256eea4d116386",
+      "bytes": 170026
     },
     {
       "id": "routes-desktop",
       "file": "11-routes-desktop.jpg",
-      "relativePath": "screenshots/run-002/11-routes-desktop.jpg",
+      "relativePath": "screenshots/run-003/11-routes-desktop.jpg",
       "state": "desktop",
       "page": "/pages/routes.html",
       "feature": "route notes",
@@ -294,13 +294,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "cfa13ab3075877204379d7e1eab1ed9beb1a1d37154f05935df1e12a384a8aab",
-      "bytes": 172034
+      "sha256": "9f22c4233ce6d4430400963244185da44da6ded9aca17badd729b4a9dc32448e",
+      "bytes": 172000
     },
     {
       "id": "field-notes-index",
       "file": "12-field-notes-index.jpg",
-      "relativePath": "screenshots/run-002/12-field-notes-index.jpg",
+      "relativePath": "screenshots/run-003/12-field-notes-index.jpg",
       "state": "desktop",
       "page": "/pages/field-notes.html",
       "feature": "field notes index",
@@ -314,13 +314,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "30e9f2386534f8474be417398fbb631c397a294f9afc6dafb3e29d1dd09de103",
-      "bytes": 114827
+      "sha256": "03fca5f83b1eac69797f163c78ce8eed184422e0bbbfb6f918a898b084ca2acd",
+      "bytes": 114991
     },
     {
       "id": "field-note-article",
       "file": "13-field-note-article.jpg",
-      "relativePath": "screenshots/run-002/13-field-note-article.jpg",
+      "relativePath": "screenshots/run-003/13-field-note-article.jpg",
       "state": "desktop",
       "page": "/pages/field-notes/reading-the-tide-before-you-launch.html",
       "feature": "field note article",
@@ -334,13 +334,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "fc6f274eec8c5b9722174de4a718be9148b329a7bea5bdabbab79a568470676b",
-      "bytes": 140027
+      "sha256": "e0840c94d7c306f2397f19a9b9c7c08001c990c5d438ea0990ba9bdebbdff7d0",
+      "bytes": 140756
     },
     {
       "id": "trip-mobile",
       "file": "14-trip-mobile.jpg",
-      "relativePath": "screenshots/run-002/14-trip-mobile.jpg",
+      "relativePath": "screenshots/run-003/14-trip-mobile.jpg",
       "state": "mobile",
       "page": "/pages/trips/harbour-morning-paddle.html",
       "feature": "trip detail mobile",
@@ -354,20 +354,20 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "6c3ccb0fb38767b6badb16800be4fb14bd3eced6e62d2f97aff66f2a17024b07",
-      "bytes": 152626
+      "sha256": "0a9b670ebdbc193b2d6575a534d90187fd9867e00576355d339466639ce8245d",
+      "bytes": 152778
     }
   ],
   "latest": {
-    "runId": "run-002",
-    "revision": 2,
+    "runId": "run-003",
+    "revision": 3,
     "status": "verified",
     "packageScore": 100,
     "score": 100,
-    "runAt": "2026-12-17T11:40:40.263844Z",
-    "markdownSha256": "fa4086aefae37a4c3df9e988f1dd0c2917aa5fc89d7064fffc3400faf6b99efe",
-    "pdfSha256": "bbad7956759948b3be94b1ceb595ec91e48a1107f837ceffb62e6c928460de42",
-    "seal": "5b6bc08b2498663ed99fe93fb7731effc01d410b961617f5c4864a0e02529c4c"
+    "runAt": "2026-12-17T12:08:31.021767Z",
+    "markdownSha256": "c98e5fdb052fdc2acec30f67e9057927beee711e1b1b70f41c10f150bf184354",
+    "pdfSha256": "ccf9fc3f401a25eceb6f7a133969d7be6e95affc0ff7e5181753f79282f880d3",
+    "seal": "24c3e54e21d82921ae62186a2c2b0def1730e03b16893fc82d61f99154188b57"
   },
   "summary": {
     "total": 14,
@@ -394,11 +394,19 @@
       "runId": "run-002",
       "date": "2026-12-17T11:40:40.263844Z",
       "summary": "Revision 2 replaces cartoon-like motifs with a professional, photography-ready visual system and recaptures 14 reviewed screenshots."
+    },
+    {
+      "revision": 3,
+      "status": "verified",
+      "score": 100,
+      "runId": "run-003",
+      "date": "2026-12-17T12:08:31.021767Z",
+      "summary": "Revision 3 aligns the header, footer, bands, and section content to one shared horizontal grid and recaptures 14 reviewed screenshots."
     }
   ],
   "seal": {
     "algorithm": "sha256",
-    "digest": "5b6bc08b2498663ed99fe93fb7731effc01d410b961617f5c4864a0e02529c4c",
+    "digest": "24c3e54e21d82921ae62186a2c2b0def1730e03b16893fc82d61f99154188b57",
     "covers": "scope, run, revision, status, package score, screenshot hashes and scores"
   }
 }

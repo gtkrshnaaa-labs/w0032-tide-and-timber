@@ -2,11 +2,11 @@
 
 - Status: **VERIFIED**
 - Package score: **100/100**
-- Revision: 2
-- Generated: 2026-12-17T11:40:40.263844Z
+- Revision: 3
+- Generated: 2026-12-17T12:08:31.021767Z
 - Project: Tide & Timber Sea Kayak Tours
 - Target: http://127.0.0.1:4341/
-- Git commit: `3b36adff2fcea082a1c1145886f9fd45e40c845b`
+- Git commit: `64a27130184183d11119f7b4a4517956c7e4f204`
 - Audit scope: task `task-002`
 - Browser: chromium at 1440x900 and 390x844
 - Vision review: automated capture plus AI contact-sheet inspection
@@ -63,26 +63,26 @@ Complete Small-group sea kayak tours, coastal expeditions, and route notes site 
 
 | State | Page | Feature | Required | Status | Score | Goal | Intent | Evidence |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| home-desktop | `/` | home | yes | passed | 100/100 | PASS | PASS | [home-desktop](screenshots/run-002/01-home-desktop.jpg) |
-| home-mobile | `/` | home | yes | passed | 100/100 | PASS | PASS | [home-mobile](screenshots/run-002/02-home-mobile.jpg) |
-| trips-desktop | `/pages/trips.html` | expedition catalogue | yes | passed | 100/100 | PASS | PASS | [trips-desktop](screenshots/run-002/03-trips-desktop.jpg) |
-| trips-filtered | `/pages/trips.html` | difficulty filter | yes | passed | 100/100 | PASS | PASS | [trips-filtered](screenshots/run-002/04-trips-filtered.jpg) |
-| trips-empty | `/pages/trips.html` | search empty state | yes | passed | 100/100 | PASS | PASS | [trips-empty](screenshots/run-002/05-trips-empty.jpg) |
-| trip-detail-desktop | `/pages/trips/harbour-morning-paddle.html` | trip detail | yes | passed | 100/100 | PASS | PASS | [trip-detail-desktop](screenshots/run-002/06-trip-detail-desktop.jpg) |
-| trip-booking-total | `/pages/trips/harbour-morning-paddle.html` | booking form | yes | passed | 100/100 | PASS | PASS | [trip-booking-total](screenshots/run-002/07-trip-booking-total.jpg) |
-| trip-booking-confirmed | `/pages/trips/harbour-morning-paddle.html` | booking confirmation | yes | passed | 100/100 | PASS | PASS | [trip-booking-confirmed](screenshots/run-002/08-trip-booking-confirmed.jpg) |
-| prepare-desktop | `/pages/prepare.html` | prepare guide | yes | passed | 100/100 | PASS | PASS | [prepare-desktop](screenshots/run-002/09-prepare-desktop.jpg) |
-| prepare-checked | `/pages/prepare.html` | packing checklist | yes | passed | 100/100 | PASS | PASS | [prepare-checked](screenshots/run-002/10-prepare-checked.jpg) |
-| routes-desktop | `/pages/routes.html` | route notes | yes | passed | 100/100 | PASS | PASS | [routes-desktop](screenshots/run-002/11-routes-desktop.jpg) |
-| field-notes-index | `/pages/field-notes.html` | field notes index | yes | passed | 100/100 | PASS | PASS | [field-notes-index](screenshots/run-002/12-field-notes-index.jpg) |
-| field-note-article | `/pages/field-notes/reading-the-tide-before-you-launch.html` | field note article | yes | passed | 100/100 | PASS | PASS | [field-note-article](screenshots/run-002/13-field-note-article.jpg) |
-| trip-mobile | `/pages/trips/harbour-morning-paddle.html` | trip detail mobile | yes | passed | 100/100 | PASS | PASS | [trip-mobile](screenshots/run-002/14-trip-mobile.jpg) |
+| home-desktop | `/` | home | yes | passed | 100/100 | PASS | PASS | [home-desktop](screenshots/run-003/01-home-desktop.jpg) |
+| home-mobile | `/` | home | yes | passed | 100/100 | PASS | PASS | [home-mobile](screenshots/run-003/02-home-mobile.jpg) |
+| trips-desktop | `/pages/trips.html` | expedition catalogue | yes | passed | 100/100 | PASS | PASS | [trips-desktop](screenshots/run-003/03-trips-desktop.jpg) |
+| trips-filtered | `/pages/trips.html` | difficulty filter | yes | passed | 100/100 | PASS | PASS | [trips-filtered](screenshots/run-003/04-trips-filtered.jpg) |
+| trips-empty | `/pages/trips.html` | search empty state | yes | passed | 100/100 | PASS | PASS | [trips-empty](screenshots/run-003/05-trips-empty.jpg) |
+| trip-detail-desktop | `/pages/trips/harbour-morning-paddle.html` | trip detail | yes | passed | 100/100 | PASS | PASS | [trip-detail-desktop](screenshots/run-003/06-trip-detail-desktop.jpg) |
+| trip-booking-total | `/pages/trips/harbour-morning-paddle.html` | booking form | yes | passed | 100/100 | PASS | PASS | [trip-booking-total](screenshots/run-003/07-trip-booking-total.jpg) |
+| trip-booking-confirmed | `/pages/trips/harbour-morning-paddle.html` | booking confirmation | yes | passed | 100/100 | PASS | PASS | [trip-booking-confirmed](screenshots/run-003/08-trip-booking-confirmed.jpg) |
+| prepare-desktop | `/pages/prepare.html` | prepare guide | yes | passed | 100/100 | PASS | PASS | [prepare-desktop](screenshots/run-003/09-prepare-desktop.jpg) |
+| prepare-checked | `/pages/prepare.html` | packing checklist | yes | passed | 100/100 | PASS | PASS | [prepare-checked](screenshots/run-003/10-prepare-checked.jpg) |
+| routes-desktop | `/pages/routes.html` | route notes | yes | passed | 100/100 | PASS | PASS | [routes-desktop](screenshots/run-003/11-routes-desktop.jpg) |
+| field-notes-index | `/pages/field-notes.html` | field notes index | yes | passed | 100/100 | PASS | PASS | [field-notes-index](screenshots/run-003/12-field-notes-index.jpg) |
+| field-note-article | `/pages/field-notes/reading-the-tide-before-you-launch.html` | field note article | yes | passed | 100/100 | PASS | PASS | [field-note-article](screenshots/run-003/13-field-note-article.jpg) |
+| trip-mobile | `/pages/trips/harbour-morning-paddle.html` | trip detail mobile | yes | passed | 100/100 | PASS | PASS | [trip-mobile](screenshots/run-003/14-trip-mobile.jpg) |
 
 ## Screenshot Evidence
 
 ### home-desktop
 
-![home-desktop](screenshots/run-002/01-home-desktop.jpg)
+![home-desktop](screenshots/run-003/01-home-desktop.jpg)
 
 - Page: `/`
 - Feature: home
@@ -94,13 +94,13 @@ Complete Small-group sea kayak tours, coastal expeditions, and route notes site 
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/01-home-desktop.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/01-home-desktop.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### home-mobile
 
-![home-mobile](screenshots/run-002/02-home-mobile.jpg)
+![home-mobile](screenshots/run-003/02-home-mobile.jpg)
 
 - Page: `/`
 - Feature: home
@@ -112,13 +112,13 @@ Complete Small-group sea kayak tours, coastal expeditions, and route notes site 
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/02-home-mobile.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/02-home-mobile.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### trips-desktop
 
-![trips-desktop](screenshots/run-002/03-trips-desktop.jpg)
+![trips-desktop](screenshots/run-003/03-trips-desktop.jpg)
 
 - Page: `/pages/trips.html`
 - Feature: expedition catalogue
@@ -130,13 +130,13 @@ Complete Small-group sea kayak tours, coastal expeditions, and route notes site 
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/03-trips-desktop.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/03-trips-desktop.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### trips-filtered
 
-![trips-filtered](screenshots/run-002/04-trips-filtered.jpg)
+![trips-filtered](screenshots/run-003/04-trips-filtered.jpg)
 
 - Page: `/pages/trips.html`
 - Feature: difficulty filter
@@ -148,13 +148,13 @@ Complete Small-group sea kayak tours, coastal expeditions, and route notes site 
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/04-trips-filtered.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/04-trips-filtered.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### trips-empty
 
-![trips-empty](screenshots/run-002/05-trips-empty.jpg)
+![trips-empty](screenshots/run-003/05-trips-empty.jpg)
 
 - Page: `/pages/trips.html`
 - Feature: search empty state
@@ -166,13 +166,13 @@ Complete Small-group sea kayak tours, coastal expeditions, and route notes site 
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/05-trips-empty.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/05-trips-empty.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### trip-detail-desktop
 
-![trip-detail-desktop](screenshots/run-002/06-trip-detail-desktop.jpg)
+![trip-detail-desktop](screenshots/run-003/06-trip-detail-desktop.jpg)
 
 - Page: `/pages/trips/harbour-morning-paddle.html`
 - Feature: trip detail
@@ -184,13 +184,13 @@ Complete Small-group sea kayak tours, coastal expeditions, and route notes site 
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/06-trip-detail-desktop.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/06-trip-detail-desktop.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### trip-booking-total
 
-![trip-booking-total](screenshots/run-002/07-trip-booking-total.jpg)
+![trip-booking-total](screenshots/run-003/07-trip-booking-total.jpg)
 
 - Page: `/pages/trips/harbour-morning-paddle.html`
 - Feature: booking form
@@ -202,13 +202,13 @@ Complete Small-group sea kayak tours, coastal expeditions, and route notes site 
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/07-trip-booking-total.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/07-trip-booking-total.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### trip-booking-confirmed
 
-![trip-booking-confirmed](screenshots/run-002/08-trip-booking-confirmed.jpg)
+![trip-booking-confirmed](screenshots/run-003/08-trip-booking-confirmed.jpg)
 
 - Page: `/pages/trips/harbour-morning-paddle.html`
 - Feature: booking confirmation
@@ -220,13 +220,13 @@ Complete Small-group sea kayak tours, coastal expeditions, and route notes site 
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/08-trip-booking-confirmed.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/08-trip-booking-confirmed.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### prepare-desktop
 
-![prepare-desktop](screenshots/run-002/09-prepare-desktop.jpg)
+![prepare-desktop](screenshots/run-003/09-prepare-desktop.jpg)
 
 - Page: `/pages/prepare.html`
 - Feature: prepare guide
@@ -238,13 +238,13 @@ Complete Small-group sea kayak tours, coastal expeditions, and route notes site 
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/09-prepare-desktop.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/09-prepare-desktop.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### prepare-checked
 
-![prepare-checked](screenshots/run-002/10-prepare-checked.jpg)
+![prepare-checked](screenshots/run-003/10-prepare-checked.jpg)
 
 - Page: `/pages/prepare.html`
 - Feature: packing checklist
@@ -256,13 +256,13 @@ Complete Small-group sea kayak tours, coastal expeditions, and route notes site 
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/10-prepare-checked.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/10-prepare-checked.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### routes-desktop
 
-![routes-desktop](screenshots/run-002/11-routes-desktop.jpg)
+![routes-desktop](screenshots/run-003/11-routes-desktop.jpg)
 
 - Page: `/pages/routes.html`
 - Feature: route notes
@@ -274,13 +274,13 @@ Complete Small-group sea kayak tours, coastal expeditions, and route notes site 
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/11-routes-desktop.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/11-routes-desktop.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### field-notes-index
 
-![field-notes-index](screenshots/run-002/12-field-notes-index.jpg)
+![field-notes-index](screenshots/run-003/12-field-notes-index.jpg)
 
 - Page: `/pages/field-notes.html`
 - Feature: field notes index
@@ -292,13 +292,13 @@ Complete Small-group sea kayak tours, coastal expeditions, and route notes site 
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/12-field-notes-index.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/12-field-notes-index.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### field-note-article
 
-![field-note-article](screenshots/run-002/13-field-note-article.jpg)
+![field-note-article](screenshots/run-003/13-field-note-article.jpg)
 
 - Page: `/pages/field-notes/reading-the-tide-before-you-launch.html`
 - Feature: field note article
@@ -310,13 +310,13 @@ Complete Small-group sea kayak tours, coastal expeditions, and route notes site 
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/13-field-note-article.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/13-field-note-article.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### trip-mobile
 
-![trip-mobile](screenshots/run-002/14-trip-mobile.jpg)
+![trip-mobile](screenshots/run-003/14-trip-mobile.jpg)
 
 - Page: `/pages/trips/harbour-morning-paddle.html`
 - Feature: trip detail mobile
@@ -328,8 +328,8 @@ Complete Small-group sea kayak tours, coastal expeditions, and route notes site 
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/14-trip-mobile.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/14-trip-mobile.jpg`
+- Revision captured: 3
 - Issues: none
 
 
@@ -338,7 +338,8 @@ Complete Small-group sea kayak tours, coastal expeditions, and route notes site 
 - Revision 1 passed the initial implementation audit at 100/100.
 - Revision 2 audited the shipped visual system against real-world sector expectations, removed cartoon-like motifs, and rebuilt typography, palette, component geometry, and photo-ready framing for credible production use.
 - The audit findings and revised art direction are documented in `docs/design-audit.md`.
-- Automated Playwright and axe checks pass with zero violations; all revision 2 screenshots were reviewed at 100/100.
+- Revision 3 aligns the header, footer, full-bleed bands, and all section content containers to one shared horizontal content grid at desktop and mobile widths, verified across home and inner pages at 1440px and 390px.
+- Automated Playwright and axe checks pass with zero violations; all revision 3 screenshots were reviewed at 100/100.
 
 ## Blocked and Untested Items
 
@@ -354,7 +355,8 @@ Complete Small-group sea kayak tours, coastal expeditions, and route notes site 
 ## Existing Evidence Audit
 
 - Revision 1 was verified at 100/100 under `screenshots/run-001` and is preserved.
-- Revision 2 seals fresh evidence under `screenshots/run-002` at 100/100.
+- Revision 2 was verified at 100/100 under `screenshots/run-002` and is preserved.
+- Revision 3 seals fresh evidence under `screenshots/run-003` at 100/100.
 
 ## Revision History
 
@@ -362,6 +364,7 @@ Complete Small-group sea kayak tours, coastal expeditions, and route notes site 
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | 1 | verified | 100/100 | run-001 | 14 | 2026-12-17T07:39:59.878048Z |
 | 2 | verified | 100/100 | run-002 | 14 | 2026-12-17T11:40:40.263844Z |
+| 3 | verified | 100/100 | run-003 | 14 | 2026-12-17T12:08:31.021767Z |
 
 ## Verification Seal
 
