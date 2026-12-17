@@ -8,7 +8,7 @@ The product requirements live in [docs/prd.md](docs/prd.md). The site renders di
 
 ## Design Direction
 
-Tidal dispatch field guide with kelp green, sun-bleached sand, coral signal, and Sora display type. A working coastal field guide: oversized Sora headlines, ledger-like trip rows, sea-condition strips, a coastal route map built from contour lines, and coral signal accents on warm sand. All visual styling lives in a single bespoke `src/styles/site.css`.
+Coastal editorial with deep pine, salt paper, muted terracotta, Lora serif display, and Inter body text. A refined, photography-first coastal tours system with hairline borders, soft ambient shadows, generous whitespace, and understated 8px controls. Clean cards and calm typography replace the field-guide poster treatment, and illustration slots are framed neutrally so real photography can drop straight in.
 
 ## Features
 

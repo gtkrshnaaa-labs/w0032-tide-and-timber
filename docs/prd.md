@@ -5,7 +5,7 @@
 - Concept: Small-group sea kayak tours, coastal expeditions, and route notes
 - Owner: gtkrshnaaa
 - Status: Implemented (v1)
-- Design direction: Tidal dispatch field guide with kelp green, sun-bleached sand, coral signal, and Sora display type
+- Design direction: Coastal editorial with deep pine, salt paper, muted terracotta, Lora serif display, and Inter body text
 
 ## 1. Product Summary
 Tide & Timber is a design stock sea kayak touring site for a small coastal guiding outfit. It presents six expeditions with route notes, live trip booking holds, a packing checklist, and field notes.
@@ -24,7 +24,7 @@ Tide & Timber is a design stock sea kayak touring site for a small coastal guidi
 Travellers, weekend visitors, and outdoor beginners looking for guided small-group kayak trips with clear practical details.
 
 ## 5. Brand and Visual Direction
-A working coastal field guide: oversized Sora headlines, ledger-like trip rows, sea-condition strips, a coastal route map built from contour lines, and coral signal accents on warm sand. This repository ships a bespoke `src/styles/site.css` with no shared template stylesheet.
+A refined, photography-first coastal tours system with hairline borders, soft ambient shadows, generous whitespace, and understated 8px controls. Clean cards and calm typography replace the field-guide poster treatment, and illustration slots are framed neutrally so real photography can drop straight in. This repository ships a bespoke `src/styles/site.css` with no shared template stylesheet.
 
 ## 6. Routes and Information Architecture
 | Route | Purpose |
